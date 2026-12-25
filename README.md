@@ -1,4 +1,7 @@
 # 功利主義のメタ適用（Meta-Application of Target-Variable Utilitarianism）
+
+対象可変功利主義（TVU）の定義集と論文シリーズ目次：https://github.com/tatsuackey
+
 ## —— 計算資源の制約下における認知・教育・社会設計の最適化とシンギュラリティへの収束 ——
 
 ### 要旨（Abstract）
